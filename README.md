@@ -62,8 +62,8 @@ Busco constantemente aprimorar minhas habilidades, explorar novas tecnologias e 
 ## 📊 Estatísticas do GitHub
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Niikoto&show_icons=true&theme=tokyonight&hide_border=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Niikoto&layout=compact&theme=tokyonight&hide_border=true"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Niikoto&theme=tokyonight"/>
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Niikoto&theme=tokyonight"/>
 </div>
 
 <div align="center">
